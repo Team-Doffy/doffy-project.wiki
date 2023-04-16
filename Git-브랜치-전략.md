@@ -5,7 +5,7 @@
 - `feature` : 기능 개발 브랜치 (dev에서 분기한 뒤 dev로 merge 후 해당 브랜치 삭제)
 
 ## 브랜치 네이밍 컨벤션
-- `feature`/`fe or be`/`이슈번호`-`작업명` _ex) feature/fe/48-login-ui_
+- `feature`/`이슈번호`-`작업명` _ex) feature/48-login-ui_
 - `release`/`버전명` _ex) release/1_
 
 ## PR Convention
